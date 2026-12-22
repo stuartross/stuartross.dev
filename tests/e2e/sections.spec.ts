@@ -35,7 +35,7 @@ test.describe("Page sections", () => {
     await expect(heading).toHaveText("Skills");
 
     const categories = page.locator(".skill-category");
-    await expect(categories).toHaveCount(3);
+    await expect(categories).toHaveCount(5);
 
     for (const category of await categories.all()) {
       const h3 = category.locator("h3");
